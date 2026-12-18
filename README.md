@@ -18,6 +18,5 @@ Certified: Anthropic Claude Certified Developer – Foundations, AWS Certified A
 ## Elsewhere
 
 - LinkedIn: [linkedin.com/in/pankajsain](https://www.linkedin.com/in/pankajsain)
-- YouTube: [@sainpankaj](https://www.youtube.com/@sainpankaj) — living, studying and working in Germany, for Indians planning the same move
 
 ![Profile views](https://komarev.com/ghpvc/?username=pankajsain7&label=PROFILE%20VIEWS&color=ff0000&style=for-the-badge&labelColor=0f0c29)
